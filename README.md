@@ -17,7 +17,7 @@ I'll share my optimizer code after the review.
 - [Pharmacy database](https://github.com/iamsudaiskhan/pharmacy-database): SQL tables and triggers that refuse expired, out-of-stock or unprescribed sales
 - [Coupon system](https://github.com/iamsudaiskhan/coupon-system): discount codes that work once, even when many people try the same code at the same moment
 
-Also: [compiler front end](https://github.com/iamsudaiskhan/compiler-front-end), [sparse table](https://github.com/iamsudaiskhan/sparse-table), [graph rendezvous](https://github.com/iamsudaiskhan/graph-rendezvous), [movie browser](https://github.com/iamsudaiskhan/movie-browser), [Mage platformer](https://github.com/iamsudaiskhan/mage-platformer), [GRASS docs to man pages](https://github.com/iamsudaiskhan/grass-md2man) and [ultimate tic-tac-toe](https://github.com/iamsudaiskhan/ultimate-tic-tac-toe).
+Also: [compiler front end](https://github.com/iamsudaiskhan/compiler-front-end), [sparse table](https://github.com/iamsudaiskhan/sparse-table), [graph rendezvous](https://github.com/iamsudaiskhan/graph-rendezvous), [movie browser](https://github.com/iamsudaiskhan/movie-browser), [Mage platformer](https://github.com/iamsudaiskhan/mage-platformer), [Business Empire](https://github.com/iamsudaiskhan/business-empire), [GRASS docs to man pages](https://github.com/iamsudaiskhan/grass-md2man) and [ultimate tic-tac-toe](https://github.com/iamsudaiskhan/ultimate-tic-tac-toe).
 
 **Work**
 - Teaching assistant for NLP, Deep Learning, Web Development and ICT
