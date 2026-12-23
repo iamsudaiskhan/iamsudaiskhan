@@ -11,6 +11,7 @@ My research code is private while the papers are under review.
 
 **Projects**
 - [Combinatorial triple solver](https://github.com/iamsudaiskhan/combinatorial-triple-solver): splits 4,960 triples into 496 groups in about 10 seconds, using symmetry and OR-Tools
+- [Disease prediction app](https://github.com/iamsudaiskhan/Disease-Prediction-Web-Application): React, Flask and scikit-learn, with a tested API
 - [Sparse table](https://github.com/iamsudaiskhan/sparse-table): a sorted array with gaps, tested against 200 random runs
 
 **Work**
