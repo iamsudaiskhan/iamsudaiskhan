@@ -1,0 +1,23 @@
+### Hi, I'm Sudais
+
+I'm a machine learning researcher and Python developer in Lahore, Pakistan. I finished my BS in Computer Science at Forman Christian College in December 2026.
+
+**Research**
+- First author of a paper on efficient optimizers for language-model training, under review
+- NLP for Pakistani languages, including Urdu, Pashto, Punjabi and Sindhi
+- Graph neural networks
+
+My research code is private while the papers are under review.
+
+**Projects**
+- [Combinatorial triple solver](https://github.com/iamsudaiskhan/combinatorial-triple-solver): splits 4,960 triples into 496 groups in about 10 seconds, using symmetry and OR-Tools
+- [Sparse table](https://github.com/iamsudaiskhan/sparse-table): a sorted array with gaps, tested against 200 random runs
+
+**Work**
+- Teaching assistant for NLP, Deep Learning, Web Development and ICT
+- Freelance Python and AI developer since 2025: 11 Fiverr orders, 10 five-star reviews
+
+**Tools:** Python, PyTorch, Hugging Face, scikit-learn, OR-Tools, SQL, React, Flask
+
+I'm open to ML engineering and research assistant roles, remote or in Lahore, from January 2027.
+[LinkedIn](https://linkedin.com/in/iamsudais) · [isudaiskhann@gmail.com](mailto:isudaiskhann@gmail.com)
