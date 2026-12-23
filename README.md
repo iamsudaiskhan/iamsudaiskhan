@@ -14,6 +14,7 @@ I'll share my optimizer code after the review.
 - [Combinatorial triple solver](https://github.com/iamsudaiskhan/combinatorial-triple-solver): splits 4,960 triples into 496 groups in under 20 seconds, using symmetry and OR-Tools
 - [Disease prediction app](https://github.com/iamsudaiskhan/Disease-Prediction-Web-Application): React, Flask and scikit-learn, with a tested API
 - [Sparse table](https://github.com/iamsudaiskhan/sparse-table): a sorted array with gaps, tested against 200 random runs
+- [Graph rendezvous](https://github.com/iamsudaiskhan/graph-rendezvous): finds the earliest point where two walkers on a graph can meet, checked against brute force
 - [Movie browser](https://github.com/iamsudaiskhan/movie-browser): a React app for browsing and searching movies
 - [Mage platformer](https://github.com/iamsudaiskhan/mage-platformer): a Pygame platform game with all its art and sound made in code
 
