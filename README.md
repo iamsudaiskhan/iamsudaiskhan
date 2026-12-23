@@ -11,7 +11,7 @@ I'll share my optimizer code after the review.
 
 **Projects**
 - [Roman Urdu emotion detection](https://github.com/iamsudaiskhan/roman-urdu-emotion): a text classifier that shows which words led to its answer
-- [Combinatorial triple solver](https://github.com/iamsudaiskhan/combinatorial-triple-solver): splits 4,960 triples into 496 groups in about 10 seconds, using symmetry and OR-Tools
+- [Combinatorial triple solver](https://github.com/iamsudaiskhan/combinatorial-triple-solver): splits 4,960 triples into 496 groups in under 20 seconds, using symmetry and OR-Tools
 - [Disease prediction app](https://github.com/iamsudaiskhan/Disease-Prediction-Web-Application): React, Flask and scikit-learn, with a tested API
 - [Sparse table](https://github.com/iamsudaiskhan/sparse-table): a sorted array with gaps, tested against 200 random runs
 - [Movie browser](https://github.com/iamsudaiskhan/movie-browser): a React app for browsing and searching movies
